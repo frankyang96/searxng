@@ -11,8 +11,6 @@ on:
       - completed
     branches:
       - master
-  schedule:
-    - cron: "05 07 * * 5"
 
 concurrency:
   group: ${{ github.workflow }}
